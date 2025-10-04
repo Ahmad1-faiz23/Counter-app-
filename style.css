@@ -1,0 +1,85 @@
+/* Basic styling */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: #1f1f2e;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  width: 350px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #ffd369;
+}
+
+#count {
+  font-size: 60px;
+  margin: 20px 0;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.green {
+  color: #4caf50;
+}
+
+.red {
+  color: #ff5252;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  flex: 1;
+  margin: 5px;
+  padding: 12px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#increaseBtn {
+  background: #4caf50;
+  color: white;
+}
+
+#increaseBtn:hover {
+  background: #45a049;
+}
+
+#decreaseBtn {
+  background: #ff5252;
+  color: white;
+}
+
+#decreaseBtn:hover {
+  background: #e04848;
+}
+
+#resetBtn {
+  background: #ffd369;
+  color: black;
+}
+
+#resetBtn:hover {
+  background: #e6c158;
+}
+
